@@ -1,0 +1,13 @@
+:root{color-scheme:light dark;--bg:#f8f9fa;--card:#ffffff;--ink:#1d2125;--muted:rgba(29,33,37,.75);--line:#dee2e6;--primary:#0f6cbf}
+@media (prefers-color-scheme:dark){:root{--bg:#1d2125;--card:#343a40;--ink:#dee2e6;--muted:rgba(222,226,230,.75);--line:#495057;--primary:#135ced}}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100dvh}
+body{background:var(--bg);color:var(--ink);font:400 .9375rem/1.5 "Noto Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:grid;place-items:center;padding:max(1rem,env(safe-area-inset-top)) max(1rem,env(safe-area-inset-right)) max(1rem,env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left))}
+main{width:100%;max-width:26rem;display:grid;gap:1rem;justify-items:center;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:.625rem;padding:2rem 1.5rem;box-shadow:0 1px 2px rgba(0,0,0,.05),0 2px 10px rgba(0,0,0,.04)}
+img{border-radius:1.2rem}
+section{display:grid;gap:.75rem;justify-items:center}
+section[hidden]{display:none}
+h1{margin:0;font-size:1.375rem;line-height:1.25}
+p{margin:0;color:var(--muted)}
+button{min-height:2.375rem;padding:.375rem 1.25rem;border:0;border-radius:2rem;background:var(--primary);color:#fff;font:inherit;font-weight:550;cursor:pointer}
+button:focus-visible{outline:2px solid var(--primary);outline-offset:2px}

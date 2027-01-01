@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.github.com https://wrapped-auth.projects-13e.workers.dev https://gitlab.fbr.group; media-src 'none'; manifest-src 'self'; worker-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Offline</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./offline.css" />
+  </head>
+  <body>
+    <main>
+      <img src="./icon-192.png" alt="" width="72" height="72" />
+      <section lang="en" data-lang="en">
+        <h1>You are offline</h1>
+        <p>This page needs a connection. What you already opened on this device keeps working; the rest comes back as soon as you are online again.</p>
+        <button type="button" data-retry>Try again</button>
+      </section>
+      <section lang="es" data-lang="es" hidden>
+        <h1>Sin conexión</h1>
+        <p>Esta página necesita conexión. Lo que ya abriste en este dispositivo sigue funcionando; el resto vuelve en cuanto tengas red otra vez.</p>
+        <button type="button" data-retry>Reintentar</button>
+      </section>
+    </main>
+    <script src="./offline.js"></script>
+  </body>
+</html>
